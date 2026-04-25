@@ -1,0 +1,460 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\visual studio\\Library_Management_System_Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\borrow\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\borrow\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\borrow\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\borrow\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\borrow\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\borrow\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\models\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\models\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\book\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\book\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\repo\\interfaces\\ibookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\repo\\interfaces\\ibookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\repo\\implementations\\bookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\repo\\implementations\\bookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\repo\\implementations\\borrowrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\repo\\implementations\\borrowrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\viewmodels\\borrowvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\viewmodels\\borrowvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\repo\\interfaces\\iborrowrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\repo\\interfaces\\iborrowrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\member\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\member\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\member\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\member\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\member\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\member\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\book\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\book\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\repo\\implementations\\memberrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\repo\\implementations\\memberrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\repo\\interfaces\\imemberrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\repo\\interfaces\\imemberrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|d:\\visual studio\\library_management_system_web\\library_management_system_web\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D816712F-24A8-4832-A6B0-229681E687F1}|Library_Management_System_Web\\Library_Management_System_Web.csproj|solutionrelative:library_management_system_web\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 285,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Borrow\\Details.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Borrow\\Details.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Borrow\\Details.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Borrow\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T15:41:08.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Borrow\\Add.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Borrow\\Add.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Borrow\\Add.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Borrow\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T15:23:26.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Borrow\\Index.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Borrow\\Index.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Borrow\\Index.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Borrow\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T15:02:32.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BorrowController.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Controllers\\BorrowController.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Controllers\\BorrowController.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Controllers\\BorrowController.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Controllers\\BorrowController.cs",
+              "ViewState": "AgIAABgAAAAAAMAp98Q1wCMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T14:36:20.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BorrowVM.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\ViewModels\\BorrowVM.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\ViewModels\\BorrowVM.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\ViewModels\\BorrowVM.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\ViewModels\\BorrowVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T14:34:14.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Member\\Details.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Member\\Details.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Member\\Details.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Member\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T14:08:13.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Member\\Update.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Member\\Update.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Member\\Update.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Member\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T14:07:11.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Member\\Add.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Member\\Add.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Member\\Add.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Member\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T14:05:10.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Member\\Index.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Member\\Index.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Member\\Index.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Member\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:58:57.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Controllers\\MemberController.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Controllers\\MemberController.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Controllers\\MemberController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:53:23.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Book\\Details.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Book\\Details.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Book\\Details.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Book\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:36:15.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Book\\Update.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Book\\Update.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Book\\Update.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Book\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:35:19.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Book\\Add.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Book\\Add.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Book\\Add.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Book\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:30:48.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Book\\Index.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:24:01.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Library_Management_System_Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:22:05.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Controllers\\BookController.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Controllers\\BookController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwDAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:17:35.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BorrowRepo.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Implementations\\BorrowRepo.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Repo\\Implementations\\BorrowRepo.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Implementations\\BorrowRepo.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Repo\\Implementations\\BorrowRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:14:00.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MemberRepo.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Implementations\\MemberRepo.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Repo\\Implementations\\MemberRepo.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Implementations\\MemberRepo.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Repo\\Implementations\\MemberRepo.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwDEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:11:18.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookRepo.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Implementations\\BookRepo.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Repo\\Implementations\\BookRepo.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Implementations\\BookRepo.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Repo\\Implementations\\BookRepo.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwCQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:03:12.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IBorrowRepo.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Interfaces\\IBorrowRepo.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Repo\\Interfaces\\IBorrowRepo.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Interfaces\\IBorrowRepo.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Repo\\Interfaces\\IBorrowRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:02:08.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IMemberRepo.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Interfaces\\IMemberRepo.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Repo\\Interfaces\\IMemberRepo.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Interfaces\\IMemberRepo.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Repo\\Interfaces\\IMemberRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:01:00.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBookRepo.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Interfaces\\IBookRepo.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Repo\\Interfaces\\IBookRepo.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Repo\\Interfaces\\IBookRepo.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Repo\\Interfaces\\IBookRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:58:18.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Program.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Program.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Program.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:52:05.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:45:49.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Borrow.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Models\\Borrow.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Models\\Borrow.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Models\\Borrow.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Models\\Borrow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:41:37.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Member.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Models\\Member.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Models\\Member.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Models\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:40:32.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Library_Management_System_Web\\Models\\Book.cs",
+              "ToolTip": "D:\\visual studio\\Library_Management_System_Web\\Library_Management_System_Web\\Models\\Book.cs",
+              "RelativeToolTip": "Library_Management_System_Web\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:36:45.582Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

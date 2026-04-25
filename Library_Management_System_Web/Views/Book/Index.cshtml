@@ -1,0 +1,33 @@
+﻿@model List<Book>
+
+	<h2>Books</h2>
+	<br/>
+	<a href="/Book/Add" class="btn btn-primary" >Add Book</a>
+	<br/>
+	<br/>
+	<table class="table" border="1">
+
+		<tr>
+			<th>ID</th>
+			<th>Title</th>
+			<th>Author</th>
+			<th>Available Copies</th>
+			<th class="text-primary">Details</th>
+			<th class="text-success">Update</th>
+			<th class="text-danger">Delete</th>
+		</tr>
+
+		@foreach(var i in Model)
+		{
+			<tr>
+				<td>@i.BookId</td>
+				<td>@i.Title</td>
+				<td>@i.Author</td>
+				<td>@i.AvailableCopies</td>
+				<td><a href="/Book/Details/@i.BookId" class="btn btn-outline-primary">Details</a></td>
+				<td><a href="/Book/Update/@i.BookId" class="btn btn-outline-success">Update</a></td>
+				<td><a href="/Book/Delete/@i.BookId" class="btn btn-outline-danger">Delete</a></td>
+			</tr>
+		}
+
+	</table>

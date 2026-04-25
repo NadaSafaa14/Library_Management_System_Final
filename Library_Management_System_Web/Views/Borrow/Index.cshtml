@@ -1,0 +1,53 @@
+﻿@model List<Library_Management_System_Web.Models.Borrow>
+
+<h2>Members</h2>
+<br />
+<a href="/Borrow/Add" class="btn btn-primary">Add Borrow</a>
+<br />
+<br />
+
+<form method="get" asp-action="Index">
+
+	<label>Filter By Status</label>
+	<select name="Status" class="form-control">
+		<option value="" >All</option>
+		<option value="Borrowed" >Borrowed</option>
+		<option value="Returned" >Returned</option>
+	</select>
+	<br/>
+	<button type="submit" class="btn btn-primary">Filter</button>
+
+</form>
+
+<br	/>
+<br/>
+<table class="table" border="1">
+
+	<tr>
+		<th>ID</th>
+		<th>Borrow Date</th>
+		<th>Return Date</th>
+		<th>Status</th>
+		<th>Book</th>
+		<th>Member</th>
+		<th class="text-primary">Details</th>
+		<th class="text-success">Return</th>
+		<th class="text-danger">Delete</th>
+	</tr>
+
+	@foreach (var i in Model)
+	{
+		<tr>
+			<td>@i.BorrowId</td>
+			<td>@i.BorrowDate</td>
+			<td>@i.ReturnDate</td>
+			<td>@i.Status</td>
+			<td>@i.Book.Title</td>
+			<td>@i.Member.MemberName</td>
+			<td><a href="/Borrow/Details/@i.BorrowId" class="btn btn-outline-primary">Details</a></td>
+			<td><a href="/Borrow/Return/@i.BorrowId" class="btn btn-outline-success">Return</a></td>
+			<td><a href="/Borrow/Delete/@i.BorrowId" class="btn btn-outline-danger">Delete</a></td>
+		</tr>
+	}
+
+</table>

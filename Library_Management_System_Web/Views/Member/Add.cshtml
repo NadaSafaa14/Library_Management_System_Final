@@ -1,0 +1,23 @@
+﻿@model Member
+
+<h2>Add Member</h2>
+<br />
+<form method="post" asp-action="Add">
+
+	<div class="form-control">
+		<label>Name</label>
+		<input class="form-control" asp-for="MemberName" />
+		<span class="text-danger" asp-validation-for="MemberName"></span>
+
+	</div>
+	<br />
+	<div class="form-control">
+		<label>Email</label>
+		<input class="form-control" asp-for="MemberEmail" />
+		<span class="text-danger" asp-validation-for="MemberEmail"></span>
+
+	</div>
+	<br />
+	<button class="btn btn-primary" type="submit">Add Member</button>
+
+</form>

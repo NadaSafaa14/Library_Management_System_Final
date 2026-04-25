@@ -1,0 +1,45 @@
+﻿@model Library_Management_System_Web.ViewModels.BorrowVM
+
+<h2>Add Borrow</h2>
+<br />
+<form method="post" asp-action="Add">
+
+	<div class="form-control">
+		<label>Borrow Date</label>
+		<input type="date" class="form-control" asp-for="BorrowDate" />
+		<span class="text-danger" asp-validation-for="BorrowDate"></span>
+
+	</div>
+	<br/>
+	<div class="form-control">
+		<label>Return Date</label>
+		<input  type="date" class="form-control" asp-for="ReturnDate" />
+		<span class="text-danger" asp-validation-for="ReturnDate"></span>
+
+	</div>
+	<br/>
+	<div class="form-control">
+		<label>Book</label>
+		<select asp-for="BookId" class="form-control">
+			@foreach(var i in Model.books)
+			{
+				<option class="form-control" value="@i.BookId">@i.Title</option>
+			}
+		</select>
+		
+	</div>
+	<br/>
+	<div class="form-control">
+		<label>Member</label>
+		<select asp-for="MemberId" class="form-control">
+			@foreach(var i in Model.members)
+			{
+				<option class="form-control" value="@i.MemberId" >@i.MemberName</option>
+			}
+		</select>
+		
+	</div>
+	<br/>
+	<button class="btn btn-primary" type="submit">Add Borrow</button>
+
+</form>

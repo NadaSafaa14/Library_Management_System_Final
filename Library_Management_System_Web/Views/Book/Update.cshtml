@@ -1,0 +1,31 @@
+﻿@model Book
+
+<h2>Update Book</h2>
+<br />
+<form method="post" asp-action="Update">
+
+	<input type="hidden" asp-for="BookId" />
+
+	<div class="form-control">
+		<label>Title</label>
+		<input class="form-control" asp-for="Title" />
+		<span class="text-danger" asp-validation-for="Title"></span>
+
+	</div>
+	<br />
+	<div class="form-control">
+		<label>Author</label>
+		<input class="form-control" asp-for="Author" />
+		<span class="text-danger" asp-validation-for="Author"></span>
+
+	</div>
+	<br />
+	<div class="form-control">
+		<label>Available Copies</label>
+		<input class="form-control" asp-for="AvailableCopies" />
+		<span class="text-danger" asp-validation-for="AvailableCopies"></span>
+	</div>
+	<br />
+	<button class="btn btn-primary" type="submit">Update Book</button>
+
+</form>
