@@ -19,5 +19,6 @@ namespace Library_Management_System_Web.Models
         public int? MemberId { get; set; }
         [ForeignKey("MemberId")]
         public Member? Member { get; set; }
+        // //
     }
 }
